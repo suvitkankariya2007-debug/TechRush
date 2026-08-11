@@ -1,27 +1,41 @@
-# Web framework
-fastapi
-uvicorn[standard]
-email-validator
+# =====================================================================
+# VaultID Project Dependencies
+# Generated from virtual environment (venv)
+# =====================================================================
 
-# Database (PostgreSQL async)
-asyncpg
-pydantic-settings
+# ── Web Framework & Server ───────────────────────────────────────────
+fastapi==0.141.1
+uvicorn[standard]==0.52.1
+pydantic==2.13.4
+pydantic-settings==2.14.2
+email-validator==2.3.0
+python-dotenv==1.2.2
 
-# Auth
-python-jose
-webauthn
+# ── Database & ORM ───────────────────────────────────────────────────
+SQLAlchemy==2.0.51
+asyncpg==0.31.0
 
-# AI Risk Engine (Modules 1-8)
-scikit-learn
-numpy
-joblib
-pandas
-SQLAlchemy
+# ── Authentication & Cryptography (Passkeys, WebAuthn & JWT) ─────────
+webauthn==3.0.0
+python-jose[cryptography]==3.5.0
+cryptography==50.0.0
+cbor2==6.1.4
+ecdsa==0.19.2
 
-# LLM Fallback (Module 3) — optional, loaded only when API keys are set
-google-generativeai
-openai
+# ── AI Risk Engine & Machine Learning ────────────────────────────────
+scikit-learn==1.9.0
+numpy==2.5.1
+pandas==3.0.5
+joblib==1.5.3
+scipy==1.18.0
 
-# Testing
-pytest
+# ── LLM Fallback Engines (Module 3) ──────────────────────────────────
+google-generativeai==0.8.6
+openai==2.53.0
 
+# ── HTTP Clients & Utilities ─────────────────────────────────────────
+requests==2.34.2
+httpx==0.28.1
+
+# ── Testing ──────────────────────────────────────────────────────────
+pytest==9.1.1
